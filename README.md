@@ -1,3 +1,3 @@
 ## ▶️ Simulation Result
 
-![Waveform](waveform.png)
+![Waveform](waveform.jpeg)
